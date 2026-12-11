@@ -18,13 +18,6 @@
 - **ProSoftLab (Fullstack, Go / Node.js / Vue 3 / PostgreSQL / Kafka)**
   - Improved geospatial item matching by **25%** and analytics dashboard load times by **30%** via PostgreSQL query tuning and Redis caching.
 
-## Public Repositories
-
-| Repository | Stack | Highlights |
-|---|---|---|
-| **[void-relay](https://github.com/NikitaDakt/void-relay)** | Vanilla ES Modules, Canvas 2D, Web Audio | Deterministic zero-DOM game engine, 810 Monte Carlo balance simulations, RU/EN localization · [Play Live](https://nikitadakt.github.io/void-relay/) · [Onepager](https://nikitadakt.github.io/void-relay/onepager.html) |
-| **[neowise-triage-task](https://github.com/NikitaDakt/neowise-triage-task)** | Node.js HTTP, Vanilla JS, `node --test` | Strict input validation, hard 300 ms AI timeout, `manual_review` fallback, `AbortController` race-condition protection, 8 HTTP integration tests |
-
 ## Core Stack
 
 - **Backend:** Python (`FastAPI`, `asyncio`, `Pydantic`, `SQLAlchemy`, `Celery`, `pytest`), Go (`chi`, `pgx`)
